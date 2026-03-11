@@ -1,16 +1,33 @@
 ## Hi there 👋
 
-<!--
-**sifatalrafi/sifatalrafi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Sifat 👋
 
-Here are some ideas to get you started:
+🎓 **CSE Student**
+💻 **Beginner Developer** passionate about learning and building with code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🙋‍♂️ About Me
+
+I am currently learning **front-end development** and building small projects to improve my skills.
+I enjoy solving problems with code and exploring new technologies. 🚀
+
+## 🛠️ Skills
+
+🌐 HTML
+🎨 CSS
+⚡ JavaScript (learning)
+🐘 PHP (basic)
+🔧 Git & GitHub
+
+## 🚧 What I'm Working On
+
+📚 Learning modern web development
+💻 Building small web projects
+🚀 Improving my coding skills
+
+## 🎯 Goals
+
+🌱 Become a better developer
+🏗️ Build real-world projects
+📈 Keep learning new technologies
+
+
