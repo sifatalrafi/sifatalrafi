@@ -1,33 +1,38 @@
 ## Hi there 👋
 
-# Hi, I'm Sifat 👋
+I'm Sifat, I am a CSE student and a beginner developer currently learning web development. I enjoy building small projects and improving my coding skills step by step. My goal is to gain practical experience and grow as a developer by working on real-world projects.
 
-🎓 **CSE Student**
-💻 **Beginner Developer** passionate about learning and building with code
+What I Can Do
 
-## 🙋‍♂️ About Me
+-Basic HTML and CSS
 
-I am currently learning **front-end development** and building small projects to improve my skills.
-I enjoy solving problems with code and exploring new technologies. 🚀
+-Learning JavaScript
 
-## 🛠️ Skills
+-Basic PHP
 
-🌐 HTML
-🎨 CSS
-⚡ JavaScript (learning)
-🐘 PHP (basic)
-🔧 Git & GitHub
+-Git and GitHub for version control
 
-## 🚧 What I'm Working On
+### What I'm Currently Working On
 
-📚 Learning modern web development
-💻 Building small web projects
-🚀 Improving my coding skills
+Learning front-end development
+Building small web projects
 
-## 🎯 Goals
+Improving my programming fundamentals
 
-🌱 Become a better developer
-🏗️ Build real-world projects
-📈 Keep learning new technologies
+### Goals
+
+Strengthen my development skills
+
+Build useful projects
+
+Continue learning new technologies
+
+### Fun Facts
+
+I have a cat
+
+My favorite anime is Demon Slayer
+
+Hobbies: art, gym, and building cool stuff
 
 
