@@ -5,7 +5,7 @@
 🎓 **CSE Student**
 💻 **Beginner Developer** passionate about learning and building with code
 
-## 🙋‍♂️ About Me
+## 🙋‍♂️ About Me/n
 
 I am currently learning **front-end development** and building small projects to improve my skills.
 I enjoy solving problems with code and exploring new technologies. 🚀
